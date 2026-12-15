@@ -1,0 +1,30 @@
+/* Apple-style finish layer (CHG-20261215-03, Ev 15 Dec 10:53 TRT). Loads after site.css; removes nothing. */
+:root{--f-ink:#1d1d1f;--f-muted:#5e5e63;--f-line:#d2d2d7;--f-stage:#f5f5f7;--f-r-s:10px;--f-r-l:22px;--head:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","Helvetica Neue",system-ui,'IBM Plex Sans',sans-serif;--body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","Helvetica Neue",system-ui,'IBM Plex Sans',sans-serif}
+html{scroll-behavior:auto}
+body{background:#fff;font-size:17px;line-height:1.53}
+h1,h2,h3{text-wrap:balance;font-weight:600}
+h1{font-size:clamp(40px,5.2vw,72px);line-height:1.05;letter-spacing:-.022em}
+h2{font-size:clamp(28px,3.2vw,44px);line-height:1.1;letter-spacing:-.012em}
+h3{font-size:21px;line-height:1.25}
+.hero .lede{font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--f-muted);border-left:0!important;padding-left:0!important}
+.eyebrow{font-size:17px;letter-spacing:0;text-transform:none;font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)!important}
+.top{padding:10px 0;min-height:52px}
+.top nav a{font-size:14px;opacity:.8}
+.hero{padding:96px 0 112px}
+section{padding:96px 0}
+.tint{background:var(--f-stage)}
+.btn{border-radius:980px;padding:12px 26px;min-height:48px;font-size:17px;font-weight:500;border:0;transition:transform .2s cubic-bezier(.23,1,.32,1),opacity .2s}
+.btn:hover{box-shadow:none;opacity:.92}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--acc-text);border:0;text-decoration:underline;text-underline-offset:4px}
+.tool,.pricebox{border:1px solid var(--f-line)!important;border-radius:var(--f-r-l)!important;box-shadow:0 8px 24px rgba(0,0,0,.06)!important;background:#fff;padding:32px}
+.tool input[type=number],.form input,.form textarea,.form select{border:1px solid var(--f-line);border-radius:var(--f-r-s);min-height:44px}
+.result{border-radius:var(--f-r-s);border-left:0!important;background:var(--f-stage)}
+.step{border-radius:var(--f-r-l);border:0;background:var(--f-stage)}
+.point h3{border-top:1px solid var(--f-line)}
+details{border-bottom:1px solid var(--f-line)}
+footer{background:var(--f-stage);border-top:1px solid var(--f-line);font-size:13px;color:var(--f-muted);padding:48px 0 64px}
+:focus-visible{outline:2px solid var(--acc-text);outline-offset:2px}
+@media(max-width:600px){h1{font-size:40px}.hero{padding:48px 0 64px}section{padding:64px 0}.tool,.pricebox{padding:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+section,.hero,main>section{border-color:var(--f-line)!important}
